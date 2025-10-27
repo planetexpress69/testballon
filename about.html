@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About Acme — who we are" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <title>About — Acme</title>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img class="brand__logo" src="/assets/icons/logo.svg" alt="Acme logo" />
+        <span>Acme</span>
+      </a>
+      <nav class="nav__menu" aria-label="Primary">
+        <a class="nav__link" href="/about.html" aria-current="page">About</a>
+        <a class="nav__link" href="/services.html">Services</a>
+        <a class="nav__link" href="/contact.html">Contact</a>
+        <button class="nav__link" data-theme-toggle type="button" aria-label="Toggle theme">Theme</button>
+      </nav>
+      <button class="nav__toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu">☰</button>
+    </div>
+    <div id="mobile-panel" class="mobile-panel container" aria-hidden="true">
+      <a class="nav__link" href="/about.html" aria-current="page">About</a>
+      <a class="nav__link" href="/services.html">Services</a>
+      <a class="nav__link" href="/contact.html">Contact</a>
+      <button class="btn btn--ghost" data-theme-toggle type="button">Toggle theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container stack">
+      <h1 class="h1">Our mission</h1>
+      <p class="p-lead max-w-prose">We help teams ship beautiful, accessible websites faster — combining thoughtful design systems with robust engineering.</p>
+    </section>
+
+    <section class="section container">
+      <div class="grid grid-2">
+        <article class="card stack">
+          <h2 class="h2">Values</h2>
+          <ul class="stack">
+            <li><strong>Quality</strong> — Sweat the details that matter.</li>
+            <li><strong>Accessibility</strong> — Build for everyone.</li>
+            <li><strong>Performance</strong> — Speed is a feature.</li>
+          </ul>
+        </article>
+        <article class="card stack">
+          <h2 class="h2">Approach</h2>
+          <p>We partner closely with your team to understand goals, design pragmatic solutions, and deliver incrementally with clear communication.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <small>© <span id="year"></span> Acme. All rights reserved.</small>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

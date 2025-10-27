@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact Acme" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <title>Contact — Acme</title>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img class="brand__logo" src="/assets/icons/logo.svg" alt="Acme logo" />
+        <span>Acme</span>
+      </a>
+      <nav class="nav__menu" aria-label="Primary">
+        <a class="nav__link" href="/about.html">About</a>
+        <a class="nav__link" href="/services.html">Services</a>
+        <a class="nav__link" href="/contact.html" aria-current="page">Contact</a>
+        <button class="nav__link" data-theme-toggle type="button" aria-label="Toggle theme">Theme</button>
+      </nav>
+      <button class="nav__toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu">☰</button>
+    </div>
+    <div id="mobile-panel" class="mobile-panel container" aria-hidden="true">
+      <a class="nav__link" href="/about.html">About</a>
+      <a class="nav__link" href="/services.html">Services</a>
+      <a class="nav__link" href="/contact.html" aria-current="page">Contact</a>
+      <button class="btn btn--ghost" data-theme-toggle type="button">Toggle theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container stack">
+      <h1 class="h1">Contact us</h1>
+      <p class="p-lead max-w-prose">We’d love to hear from you. Fill out the form and we’ll get back within one business day.</p>
+    </section>
+
+    <section class="section container">
+      <form class="card stack" action="#" method="post" novalidate>
+        <div class="form-row">
+          <div>
+            <label for="name">Name</label>
+            <input class="input" id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="you@company.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="company">Company</label>
+            <input class="input" id="company" name="company" type="text" placeholder="Your company" />
+          </div>
+          <div>
+            <label for="budget">Budget</label>
+            <select class="input" id="budget" name="budget">
+              <option value="" selected>Select a range</option>
+              <option value="<10k">Under $10k</option>
+              <option value="10-25k">$10k–$25k</option>
+              <option value=">25k">Over $25k</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea class="input" id="message" name="message" rows="6" placeholder="Tell us about your project" required></textarea>
+        </div>
+        <div class="cluster" style="justify-content: flex-end">
+          <button class="btn btn--primary" type="submit">Send message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <small>© <span id="year"></span> Acme. All rights reserved.</small>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
